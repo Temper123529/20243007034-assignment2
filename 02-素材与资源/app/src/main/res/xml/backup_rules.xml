@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- No user data is stored on disk, so nothing needs to be backed up. -->
+</full-backup-content>

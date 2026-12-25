@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- No user data is stored on disk, so nothing needs to be backed up. -->
+    </cloud-backup>
+</data-extraction-rules>
